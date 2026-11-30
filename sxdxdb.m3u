@@ -43,7 +43,7 @@ http://192.168.100.133:5888/udp/239.111.205.51:5140
 http://192.168.100.133:5888/rtp/239.109.205.97:8712
 http://192.168.100.133:5888/udp/239.111.205.64:5140
 #EXTINF:-1,tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://epg.112114.xyz/logo/贵州卫视.png" group-title="4K UHD",贵州卫视4K
-http://192.168.100.133:5888/udp//239.111.205.68:5140
+http://192.168.100.133:5888/udp/239.111.205.68:5140
 #EXTINF:-1,tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://epg.112114.xyz/logo/辽宁卫视.png" group-title="卫4K UHD",辽宁卫视4K
 http://192.168.100.133:5888/udp/239.111.205.69:5140
 #EXTINF:-1,tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://epg.112114.xyz/logo/重庆卫视.png" group-title="4K UHD",重庆卫视4K

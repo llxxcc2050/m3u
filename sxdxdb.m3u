@@ -13,7 +13,7 @@ http://192.168.100.133:5888/udp/239.111.205.38:5140
 #EXTINF:-1 tvg-id="CCTV16" tvg-logo="https://epg.112114.xyz/logo/CCTV16.png" group-title="4K UHD" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 4K
 http://192.168.100.133:5888/udp/239.111.205.134:5140
 http://192.168.100.133:5888/udp/239.110.205.98:7884
-#EXTINF:-1 tvg-id="求索4K" tvg-logo="https://epg.112114.xyz/logo/求索动物.png" group-title="4K UHD" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",求索4K
+#EXTINF:-1 tvg-id="爱上4K" tvg-logo="https://epg.112114.xyz/logo/爱上4K.png" group-title="4K UHD" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",爱上4K
 http://192.168.100.133:5888/udp/239.112.205.186:5140
 http://192.168.100.133:5888/rtp/239.109.205.53:8360
 #EXTINF:-1 tvg-id="四川卫视4K" tvg-logo="https://epg.112114.xyz/logo/四川卫视.png" group-title="4K UHD" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视 4K

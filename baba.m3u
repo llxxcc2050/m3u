@@ -58,7 +58,7 @@ https://vcstiok.serv00.net/sxlt.php?id=CCTV-13-HD
 https://vcstiok.serv00.net/sxlt.php?id=CCTV-14-HD
 #EXTINF:-1,tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv15.png" group-title="央视",CCTV15
 https://vcstiok.serv00.net/sxlt.php?id=CCTV-15-HD
-#EXTINF:-1 tvg-name="cctv16" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv16.png" group-title="央视-MCP",cctv16奥林匹克
+#EXTINF:-1 tvg-name="cctv16" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv16.png" group-title="央视",cctv16奥林匹克
 http://111.20.33.93/PLTV/88888893/224/3221226921/index.m3u8
 #EXTINF:-1,tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv17.png" group-title="央视",CCTV17
 https://vcstiok.serv00.net/sxlt.php?id=cctv17-HD

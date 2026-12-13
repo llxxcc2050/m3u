@@ -22,11 +22,11 @@ https://ipfh.686681.xyz/968663920
 #http://171.213.133.52:8888/udp/239.94.1.163:5140
 
 #EXTINF:-1 tvg-name="cctv164k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv16.png" group-title="央视-MCP",cctv164K-MCP
-https://mursor.ottiptv.cc/mcp/cctv164k.m3u8?userid=7816469203&sign=c7c62d98290284cd66e0ea73e9ca5c78f89020b6b52a5c904b2221193d55ab33bc8febde1cb2c625c238e9b4715c6891c719f2b840d9c32d50be9765c9f005745425d6f571aeb3eb0d03ff03bea88aa3&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
+https://mursor.ottiptv.cc/mcp/cctv164k.m3u8?userid=7816469203&sign=7559a96ab7a69203639a66d00b86bbe4fe6d40d8bb7a07d2c15ac5277bfa62e5b7350f3b90bc1db9f38058784129c6356e7d72558304a1bdf78fbc96a6a4a66ffbd3cbd26f1e2a3bf09c5ea26d9f5e81&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
 #EXTINF:-1 tvg-name="cctv4k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv4k.png" group-title="央视-MCP",cctv4k-MCP
-https://mursor.ottiptv.cc/mcp/cctv4k.m3u8?userid=7816469203&sign=9d010243aa008c680f0d15887829884f0e4e1e8ee3597a689f458f2428eda9cfe1113912a9319f2c68c6604f87c02bcfefcf7bc894d2fdce9294a01ec3bf2f2db3bd5b4dd8f97069102e7f2b8f2e&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
+https://mursor.ottiptv.cc/mcp/cctv4k.m3u8?userid=7816469203&sign=f3016ffd6b1de106146f1cd9c809debf8e3eb33af5c54a1bf99f4bb2f24ad1cebfbeff70ce3d4d1330fc7784fee24eaa54dd0936de111df43004ebdad5063dde5de958417bcfa5b156ec4fa64fcc&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
 #EXTINF:-1 tvg-name="cctv8k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv8k.png" group-title="央视-MCP",cctv8k-MCP
-https://mursor.ottiptv.cc/mcp/cctv8k.m3u8?userid=7816469203&sign=4463eb15ecce862655424a35654c60dd6538d766ec9858333f753ed1f8190656dddbd41914202047b3384b123a84b45274472660a3646b4e068473f3e120b408d25c276a3b1689547e751dfe3955&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
+https://mursor.ottiptv.cc/mcp/cctv8k.m3u8?userid=7816469203&sign=fede98a524b1370d396458fb1fd36841dcb065c59dd9349e1f8e60d427f93655281addb692889d7cdae82027c5ecd35e4a2ec28337e54f7811fed75537c6cc3c1f114fdde9e4e47ba05cfee52fcb&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
 
 #EXTINF:-1,tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv1.png" group-title="央视",CCTV1
 https://vcstiok.serv00.net/sxlt.php?id=CCTV-1-HD
@@ -39,7 +39,7 @@ https://vcstiok.serv00.net/sxlt.php?id=CCTV-4-HD
 #EXTINF:-1,tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv5.png" group-title="央视",CCTV5
 https://vcstiok.serv00.net/sxlt.php?id=CCTV-5-HD
 #EXTINF:-1 tvg-name="cctv5p" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv5p.png" group-title="央视-MCP",cctv5+
-https://mursor.ottiptv.cc/mcp/cctv5p.m3u8?userid=7816469203&sign=c9078558d4bc7f2b3471b87abc888d93669d68ef0b1c919a5a9e98dd4bb7ca8cc2b7d33e871480cc250781aec3ac95d5c3c6912ce0dd38e927507b1ac65adeccc23ef78d82b37ecc0bcd7d5a7d9b&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
+https://mursor.ottiptv.cc/mcp/cctv5p.m3u8?userid=7816469203&sign=63f2d313791661725fa33efea3c60c146f1a06a2631fa9ce123f929f2399ae89f0ea502d54247cff010f88c1fd5f5588430d32e510cf7b0a02e0fbdbccc5ee912d4c8ce94fcc7941d2472a9fec8d&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
 #EXTINF:-1,tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv6.png" group-title="央视",CCTV6
 https://vcstiok.serv00.net/sxlt.php?id=CCTV-6-HD
 #EXTINF:-1,tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv7.png" group-title="央视",CCTV7

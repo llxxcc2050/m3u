@@ -21,9 +21,9 @@ http://120.76.248.139/live/bfgd/4200000180.m3u8
 https://ipfh.686681.xyz/968663920
 #http://171.213.133.52:8888/udp/239.94.1.163:5140
 
-#EXTINF:-1 tvg-name="cctv4k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv4k.png" group-title="央视-MCP",cctv4k 超高清
+#EXTINF:-1 tvg-name="cctv4k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv4k.png" group-title="央视-超高清",cctv4k 超高清
 http://111.20.33.93/PLTV/88888893/224/3221227140/index.m3u8
-#EXTINF:-1 tvg-name="cctv8k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv8k.png" group-title="央视-MCP",cctv8k 超高清
+#EXTINF:-1 tvg-name="cctv8k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv8k.png" group-title="央视-超高清",cctv8k 超高清
 https://live.catvod.com/playlist.m3u?id=fx%3AaHR0cHM6Ly9obHMuY2F0dm9kLmNvbS9jY3R2OGs_ZXhwPTE3OTc3NTYwMjQmc2lnbj0yN2ExZjllYmNkNjA0NjFmZjYxYmIwMDEyNzFkMmY1NGJiYjBjN2M5MDI1Y2Q2MDkyOGM1ZTlmMjRiMjFlOWFk&tk=74fe28fb05e1f28de1f06ef8c3738549
 
 #EXTINF:-1,tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv1.png" group-title="央视",CCTV1

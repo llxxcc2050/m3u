@@ -59,7 +59,7 @@ https://vcstiok.serv00.net/sxlt.php?id=CCTV-14-HD
 #EXTINF:-1,tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv15.png" group-title="央视",CCTV15
 https://vcstiok.serv00.net/sxlt.php?id=CCTV-15-HD
 #EXTINF:-1 tvg-name="cctv16" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv16.png" group-title="央视-MCP",cctv16奥林匹克
-https://mursor.ottiptv.cc/mcp/cctv16.m3u8?userid=7816469203&sign=7c86b226e7ea5f6a51816f9cc631e53d267eaff0d4381d0138000b2ea4d3a958be5dd922d454852cec817e9a3324e09227c61a53f24f66f6ccff51df8203437f7550922132c556681802ec626748&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
+http://111.20.33.93/PLTV/88888893/224/3221226921/index.m3u8
 #EXTINF:-1,tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv17.png" group-title="央视",CCTV17
 https://vcstiok.serv00.net/sxlt.php?id=cctv17-HD
 

@@ -21,8 +21,8 @@ http://120.76.248.139/live/bfgd/4200000180.m3u8
 https://ipfh.686681.xyz/968663920
 #http://171.213.133.52:8888/udp/239.94.1.163:5140
 
-#EXTINF:-1 tvg-name="cctv4k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv4k.png" group-title="央视-超高清P",cctv4k 超高清
-http://101.35.240.114:88/live.php?id=CCTV4K|User-Agent="iPhone"
+#EXTINF:-1 tvg-name="cctv4k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv4k.png" group-title="央视-超高清",cctv4k 超高清
+http://192.187.124.34:81/live/cctv4ka.m3u8
 #EXTINF:-1 tvg-name="cctv8k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv8k.png" group-title="央视-超高清",cctv8k 超高清
 https://mursor.ottiptv.cc/mcp/cctv8k.m3u8?userid=7816469203&sign=cb283d1d1ba5380b437bbd5e6a71afb3cbb88e5b3744af9cc0a0c78f94546682c2a292a393e1088e96f7915019753ef74a01ad424954815a4629984471a40b10635742398479bba4af39172f88e6&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
 
@@ -59,7 +59,7 @@ https://vcstiok.serv00.net/sxlt.php?id=CCTV-14-HD
 #EXTINF:-1,tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv15.png" group-title="央视",CCTV15
 https://vcstiok.serv00.net/sxlt.php?id=CCTV-15-HD
 #EXTINF:-1 tvg-name="cctv16" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv16.png" group-title="央视",cctv16奥林匹克
-https://mursor.ottiptv.cc/mcp/cctv16.m3u8?userid=7816469203&sign=6023d62057bcb89f6df24dcbd6c20ec826d7797febe42262745128a7795c6a207b663500c2741396dca7ae05ce0af937d4674f9bb8c2c2900e9ea8f18477b103484e5c7583e8434d245d50535075&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
+http://192.187.124.34:81/live/cctv164k.m3u8
 #EXTINF:-1,tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv17.png" group-title="央视",CCTV17
 https://vcstiok.serv00.net/sxlt.php?id=cctv17-HD
 

@@ -24,7 +24,7 @@ https://ipfh.686681.xyz/968663920
 #EXTINF:-1 tvg-name="cctv4k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv4k.png" group-title="央视-超高清",cctv4k 超高清
 http://192.187.124.34:81/live/cctv4ka.m3u8
 #EXTINF:-1 tvg-name="cctv8k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv8k.png" group-title="央视-超高清",cctv8k 超高清
-https://mursor.ottiptv.cc/mcp/cctv8k.m3u8?userid=7816469203&sign=cb283d1d1ba5380b437bbd5e6a71afb3cbb88e5b3744af9cc0a0c78f94546682c2a292a393e1088e96f7915019753ef74a01ad424954815a4629984471a40b10635742398479bba4af39172f88e6&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
+https://yspwky.20140411.xyz/cctv8k.m3u8
 
 #EXTINF:-1,tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv1.png" group-title="央视",CCTV1
 https://vcstiok.serv00.net/sxlt.php?id=CCTV-1-HD

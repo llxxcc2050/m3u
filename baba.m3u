@@ -6,8 +6,6 @@ https://ipfh.686681.xyz/fengshows-info.flv
 https://ipfh.686681.xyz/fengshows-chinese.flv
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://ipfh.686681.xyz/logo-cache/0ed1631cad44391e486c.png?v=1792550087234&from=source" catchup="none" group-title="香港",凤凰香港
 https://ipfh.686681.xyz/fengshows-hongkong.flv
-#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://ipfh.686681.xyz/logo-cache/5809d958fecaa0daf94a.png?v=1792550087234&from=source" catchup="none" group-title="香港",香港卫视
-https://ipfh.686681.xyz/relay/hkstv-live.m3u8
 
 #EXTINF:-1,tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://epg.v1.mk/logo/凤凰资讯.png" group-title="凤凰秀",凤凰资讯台
 https://vcstiok.serv00.net/fhxyh.php?from=web&id=fhzx$fhx|User-Agent="okhttp"

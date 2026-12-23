@@ -1,14 +1,10 @@
 #EXTM3U x-tvg-url="https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/playback.xml,https://hk.gh-proxy.org/raw.githubusercontent.com/develop202/migu_video/refs/heads/main/playback.xml,https://develop202.github.io/migu_video/playback.xml,https://raw.githubusercontents.com/develop202/migu_video/refs/heads/main/playback.xml" catchup="append" catchup-source="&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
 
 #EXTINF:-1,tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://epg.v1.mk/logo/凤凰资讯.png" group-title="凤凰秀",凤凰资讯台
-http://45.192.97.170:8880/play/37304.m3u8
 https://vcstiok.serv00.net/fhxyh.php?from=web&id=fhzx$fhx|User-Agent="okhttp"
 #EXTINF:-1,tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://epg.v1.mk/logo/凤凰中文.png" group-title="凤凰秀",凤凰中文台
-http://45.192.97.170:8880/play/153395.m3u8
 https://vcstiok.serv00.net/fhxyh.php?from=web&id=fhzw$fhx|User-Agent="okhttp"
 #EXTINF:-1,tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://epg.v1.mk/logo/凤凰香港.png" group-title="凤凰秀",凤凰香港台
-http://45.192.97.170:8880/play/37305.m3u8
-http://45.192.97.170:8880/play/339436.m3u8
 https://vcstiok.serv00.net/fhxyh.php?from=web&id=fhhk$fhx|User-Agent="okhttp"
 
 #EXTINF:-1,tvg-id="书画" tvg-name="书画" tvg-logo="https://epg.112114.xyz/logo/书画.png" group-title="其他",书画频道

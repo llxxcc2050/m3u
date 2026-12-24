@@ -14,8 +14,10 @@ https://ipfh.686681.xyz/968663920
 #http://171.213.133.52:8888/udp/239.94.1.163:5140
 
 #EXTINF:-1 tvg-name="cctv4k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv4k.png" group-title="央视-超高清",cctv4k 超高清
+http://104.152.209.49:8181/720p/cctv4k.m3u8
 http://192.187.124.34:81/live/cctv4ka.m3u8
 #EXTINF:-1 tvg-name="cctv8k" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/cctv8k.png" group-title="央视-超高清",cctv8k 超高清
+http://192.151.150.154/live/cctv8k.m3u8
 https://free.ottiptv.cc/mcp/cctv8k.m3u8?userid=7816469203&sign=38e60616f7f48c481566c98921f266b6e024883f8826bb744311452b3bc7a6900d5025e278bf91132a17ca78b41fc0943a66a00cdf515c76bb857ae9346b03629c60d75d884d439c145e795e356b&auth_token=f678a456bbd1b3469d6e10cebcd01b3b|User-Agent="qqlive"
 https://yspwky.20140411.xyz/cctv8k.m3u8
 
